@@ -1,0 +1,10 @@
+version: 2
+
+models:
+  - name: stg_dummy
+    description: "POC dbt model to validate Git → dbt Cloud → Snowflake"
+    columns:
+      - name: run_date
+        description: "Date when model ran"
+        tests:
+          - not_null
