@@ -1,0 +1,11 @@
+name: dbt_snowflake_poc
+version: '1.0'
+
+profile: dbt_snowflake_poc
+
+model-paths: ["models"]
+
+models:
+  dbt_snowflake_poc:
+    staging:
+      +materialized: view
